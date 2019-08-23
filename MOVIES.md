@@ -1,5 +1,0 @@
-### FAV MOVIES
-1. ******SUPER 30****** -           INSPIRATIONAL
-1.** KGF **      -          ACTION MOVIE
-1.** SURGICAL STRIKE **-    PATRIORTISM  
-1. **HOBBS AND SHAW**-ACTION MOVIE
